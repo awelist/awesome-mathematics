@@ -76,6 +76,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Netlib](https://www.netlib.org/) – Repository of numerical software libraries.
 - [SciPy](https://scipy.org/) – Scientific computing library for numerical methods.
 - [Julia Math Ecosystem](https://julialang.org/) – High-performance numerical computing language and libraries.
+- [Puzzle Fern Logic Solvers](https://github.com/soler-yang/puzzlefern-logic-solvers) – Deterministic DP Nonogram line-logic, GF(2) Lights Out, Water Sort BFS, and Killer Sudoku combinatorics solvers for [puzzlefern.com](https://puzzlefern.com/).
 - [PETSc](https://petsc.org/) – Scalable solvers for large-scale numerical problems.
 
 ## Optimization
