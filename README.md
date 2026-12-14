@@ -100,6 +100,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Plotly](https://plotly.com/) – Interactive plotting library for data and math visualization.
 - [Desmos](https://www.desmos.com/) – Online graphing calculator for functions and equations.
 - [GeoGebra](https://www.geogebra.org/) – Interactive geometry and algebra visualization tool.
+- [GraphingPilot](https://graphingpilot.com/) – Free online graphing calculator with step-by-step guides — plot functions, find zeros and intersections, no download or sign-up.
 - [Manim](https://www.manim.community/) – Mathematical animation engine popularized by 3Blue1Brown.
 
 ## Datasets & Open Science
