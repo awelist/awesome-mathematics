@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [nLab](https://ncatlab.org/nlab/show/HomePage) – Wiki-style reference for category theory and higher mathematics.
 - [Stacks Project](https://stacks.math.columbia.edu/) – Open-source textbook on algebraic geometry.
 - [Lean Mathematical Library](https://leanprover-community.github.io/mathlib/) – Formalized mathematics in the Lean proof assistant.
+- [open-mathematics](https://github.com/nazeeh111/open-mathematics) - Open repository of machine-checked proofs and computational results in combinatorics, finite group theory, and number theory.
 
 ## Applied Mathematics
 
