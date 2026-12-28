@@ -48,6 +48,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Applied Mathematics
 
+- [Principles of Recorded Analysis](https://github.com/Adam-Anthony-Rogers/Principles-of-Recorded-Analysis) – Worked examples and proofs of how much information a measurement must retain for exact recovery.
 - [SIAM](https://www.siam.org/) – Society for Industrial and Applied Mathematics resources and publications.
 - [MIT OpenCourseWare – Applied Mathematics](https://ocw.mit.edu/) – Applied math lectures and notes.
 - [Wolfram Demonstrations Project](https://demonstrations.wolfram.com/) – Interactive visualizations of mathematical concepts.
